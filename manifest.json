@@ -7,11 +7,12 @@
       "source_repository": "Jcortes416/Deep-Learning-Using-Keras",
       "source_notebook": "Deep Learning Using Keras.ipynb",
       "source_blob_sha": "18b8f6d07b9ce0a0a63ba9cb45ed2e1907fc763d",
-      "status": "runtime-unverified",
-      "notes": "CSV inputs absent; validation/test separation needs review.",
+      "status": "smoke-execution-pending",
+      "notes": "The original CSV files are unavailable. Uses scikit-learn's bundled diabetes regression dataset as a reproducible substitute, comparing three dense architectures against a mean baseline. Test data is excluded from training and validation.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -20,12 +21,13 @@
       "source_repository": "Jcortes416/Natural-Language-Processing-NLP-",
       "source_notebook": "Natural Language Processing (NLP).ipynb",
       "source_blob_sha": "a906a090f8673a90595463fcbb7ec6a9ddfda0e4",
-      "status": "runtime-unverified",
-      "notes": "Legacy BlenderBot conversation API; proposed compatibility environment.",
+      "status": "smoke-execution-pending",
+      "notes": "Replaces the retired Conversation pipeline with direct BlenderBot tokenization and generation, including dialogue history.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Use float32 where bfloat16 was specified"
+        "Use float32 where bfloat16 was specified",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -34,12 +36,13 @@
       "source_repository": "Jcortes416/Sentence-Embedding",
       "source_notebook": "Sentence Embedding.ipynb",
       "source_blob_sha": "b4e6c47520a87d4718dbd6216df52b474ec77564",
-      "status": "runtime-unverified",
-      "notes": "MiniLM cosine similarity.",
+      "status": "smoke-execution-pending",
+      "notes": "MiniLM semantic similarity with a positive and unrelated comparison; smoke assertion on ranking.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Use float32 where bfloat16 was specified"
+        "Use float32 where bfloat16 was specified",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -48,12 +51,13 @@
       "source_repository": "Jcortes416/Summarizer",
       "source_notebook": "Summerizer.ipynb",
       "source_blob_sha": "a9f5dc95753bf07c29847a9f319faeac6abfd8df",
-      "status": "runtime-unverified",
-      "notes": "BART generation.",
+      "status": "smoke-execution-pending",
+      "notes": "BART abstractive generation, direct model API; nonempty result is a smoke check, not factuality evaluation.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Use float32 where bfloat16 was specified"
+        "Use float32 where bfloat16 was specified",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -62,13 +66,14 @@
       "source_repository": "Jcortes416/Summarizer-to-Translation-Combo",
       "source_notebook": "Summerizer to Translation Combo.ipynb",
       "source_blob_sha": "375b8b5f6030315d929b968e3852d6009b382406",
-      "status": "runtime-unverified",
-      "notes": "BART and NLLB pipeline.",
+      "status": "smoke-execution-pending",
+      "notes": "BART summary feeds NLLB translation, rather than translating the original passage.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
         "Translate generated summary",
-        "Use float32 where bfloat16 was specified"
+        "Use float32 where bfloat16 was specified",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -77,12 +82,13 @@
       "source_repository": "Jcortes416/Translator",
       "source_notebook": "Translator.ipynb",
       "source_blob_sha": "fea1c096f694a541706ee1147bf00359cf38cf38",
-      "status": "runtime-unverified",
-      "notes": "NLLB multilingual generation.",
+      "status": "smoke-execution-pending",
+      "notes": "NLLB direct generation with explicit French target language token.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Use float32 where bfloat16 was specified"
+        "Use float32 where bfloat16 was specified",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -91,11 +97,12 @@
       "source_repository": "Jcortes416/Image-Caption",
       "source_notebook": "Image Caption.ipynb",
       "source_blob_sha": "788b50abca226355d6b035e1cbe409cadb9d4858",
-      "status": "runtime-unverified",
-      "notes": "BLIP caption generation.",
+      "status": "smoke-execution-pending",
+      "notes": "BLIP captioning of the bundled scikit-image astronaut photograph (NASA); no external image URL.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -104,11 +111,12 @@
       "source_repository": "Jcortes416/Image-Classification-Zero-Shot-",
       "source_notebook": "Image Classification (Zero Shot).ipynb",
       "source_blob_sha": "eb3d510f2cc61f87b9d1e20c8b319dc25addd362",
-      "status": "runtime-unverified",
-      "notes": "CLIP candidate-label ranking.",
+      "status": "smoke-execution-pending",
+      "notes": "CLIP candidate-relative probabilities using a bundled photograph.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -117,12 +125,13 @@
       "source_repository": "Jcortes416/Image-Object-Detection",
       "source_notebook": "Image Object Detection.ipynb",
       "source_blob_sha": "b4e3b5cfd84c5ddbb730bfca7bd0e2b079b4e54c",
-      "status": "runtime-unverified",
-      "notes": "DETR bounding boxes.",
+      "status": "smoke-execution-pending",
+      "notes": "DETR detection with thresholded bounding boxes and portable visualization.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Default font fallback"
+        "Default font fallback",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -131,11 +140,12 @@
       "source_repository": "Jcortes416/Image-QA",
       "source_notebook": "Image QA.ipynb",
       "source_blob_sha": "77c62cd0c06e6a1e9042a5a0805ded9894c7d1df",
-      "status": "runtime-unverified",
-      "notes": "BLIP question answering.",
+      "status": "smoke-execution-pending",
+      "notes": "BLIP visual question answering using a bundled photograph.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -144,11 +154,12 @@
       "source_repository": "Jcortes416/Image-Retrieval",
       "source_notebook": "Image Retrival.ipynb",
       "source_blob_sha": "08df2f013778bcecdd902c03ee69e389caca7429",
-      "status": "runtime-unverified",
-      "notes": "BLIP single-pair matching, not a retrieval benchmark.",
+      "status": "smoke-execution-pending",
+      "notes": "BLIP image-text matching for two candidate captions, not a benchmark of retrieval accuracy.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -157,13 +168,14 @@
       "source_repository": "Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Long-Text-Demo",
       "source_notebook": "Auto Speech Recognition LONG (Whisper Speech to Text) with DEMO.ipynb",
       "source_blob_sha": "77dfcdca6a16c54347499f8c56631acabc38e2d9",
-      "status": "runtime-unverified",
-      "notes": "Whisper timestamps, chunking and Gradio; local audio required.",
+      "status": "smoke-execution-pending",
+      "notes": "Creates more than 30 seconds of synthetic speech, transcribes using chunking and timestamps, and offers an optional local Gradio interface.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
         "Configurable audio input",
-        "Gradio UI launch opt-in"
+        "Gradio UI launch opt-in",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -172,12 +184,13 @@
       "source_repository": "Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Text-with-DEMO",
       "source_notebook": "Auto Speech Recognition (Whisper Speech to Text) with DEMO.ipynb",
       "source_blob_sha": "2c90b52030ece4a2065c00d25d069c628ecd6e54",
-      "status": "runtime-unverified",
-      "notes": "Whisper microphone/upload UI.",
+      "status": "smoke-execution-pending",
+      "notes": "Tests the Whisper callback and creates a Gradio upload/microphone UI; server launch is explicit opt-in.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Gradio UI launch opt-in"
+        "Gradio UI launch opt-in",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -186,12 +199,13 @@
       "source_repository": "Jcortes416/Auto-Speech-Recognition-with-Whisper",
       "source_notebook": "Auto Speech Recgnition (Whisper Speech to Text).ipynb",
       "source_blob_sha": "c122e451fcd18fd99bc14f49e70cdc0e042ef2f1",
-      "status": "runtime-unverified",
-      "notes": "Distil-Whisper inference.",
+      "status": "smoke-execution-pending",
+      "notes": "Transcribes a locally generated synthetic speech fixture with explicit sample rate; no private audio or external dataset required.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
-        "Gradio UI launch opt-in"
+        "Gradio UI launch opt-in",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -200,11 +214,12 @@
       "source_repository": "Jcortes416/Text-to-Speech",
       "source_notebook": "Text to Speech.ipynb",
       "source_blob_sha": "708ac870e43135e58d19d5745af6821a8e046900",
-      "status": "runtime-unverified",
-      "notes": "Bark audio generation.",
+      "status": "smoke-execution-pending",
+      "notes": "Bark short text generation; validates finite, nonempty waveform and positive sample rate.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -213,11 +228,12 @@
       "source_repository": "Jcortes416/Zero-Shot-Audio-Classification",
       "source_notebook": "Audio Classsification (Zero Shot).ipynb",
       "source_blob_sha": "5866a944ab80cd8dcf1a8f5c7c7d402fc8c4ab0c",
-      "status": "runtime-unverified",
-      "notes": "CLAP audio scoring.",
+      "status": "smoke-execution-pending",
+      "notes": "CLAP ranking for a synthetic sine tone; verifies score range and candidate coverage, not classification accuracy.",
       "changes": [
         "Removed stored outputs and metadata",
-        "Removed inline pip installations"
+        "Removed inline pip installations",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     },
     {
@@ -226,13 +242,14 @@
       "source_repository": "Jcortes416/Hugging-Spaces-Deployment-API",
       "source_notebook": "Hugging Spaces Deployment API.ipynb",
       "source_blob_sha": "ef3b1349e0bdbf3f643ef44e0dca8d9dce0e7faf",
-      "status": "runtime-unverified",
-      "notes": "Gradio local UI and remote client; service availability unverified.",
+      "status": "smoke-execution-pending",
+      "notes": "Tests a local BLIP caption endpoint via Gradio client; the original remote Space is opt-in and requires an available endpoint.",
       "changes": [
         "Removed stored outputs and metadata",
         "Removed inline pip installations",
         "Gradio UI launch opt-in",
-        "Remote inference opt-in"
+        "Remote inference opt-in",
+        "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ]
     }
   ]

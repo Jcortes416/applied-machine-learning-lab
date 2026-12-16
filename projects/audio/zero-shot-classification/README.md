@@ -1,23 +1,17 @@
 # Zero-shot audio classification
 
-CLAP audio scoring.
+CLAP ranking for a synthetic sine tone; verifies score range and candidate coverage, not classification accuracy.
 
-## Reproduce locally
+## Execution
 
-Use a separate Python 3.10/3.11 environment. From this directory:
+Use Python 3.11 in a separate virtual environment. Install `requirements.txt`; CPU PyTorch wheels can be installed from https://download.pytorch.org/whl/cpu before the requirements. Speech recognition projects require espeak and ffmpeg. Run from the repository root:
 
 ```sh
-python -m venv .venv
-# Activate the environment for your OS.
-python -m pip install -r requirements.txt
-python -m jupyterlab Experiment.ipynb
+python scripts/run_notebook.py projects/audio/zero-shot-classification
 ```
 
-**Status:** migrated, runtime unverified. Dependencies are proposed compatibility ranges; model/data downloads may be required. Set ML_ENABLE_UI=1 only for an intentional interactive demo; ML_ENABLE_REMOTE=1 only for intentional remote calls. For long-form speech use ML_AUDIO_FILE. No performance claims are made. Review model/data/tutorial licenses before redistribution.
+The runner executes a fresh kernel, fails on errors, and saves outputs under artifacts/. Model checkpoints are downloaded on first execution. The UI is opt-in; the deployment demo tests a loopback-only server and leaves the original hosted endpoint opt-in. This is a smoke experiment, not a performance benchmark.
 
-## Provenance
+**Validation:** pending successful recorded execution. See GitHub Actions for job results and notebook artifacts.
 
-Original [Zero-Shot-Audio-Classification](https://github.com/Jcortes416/Zero-Shot-Audio-Classification), notebook blob `5866a944ab80cd8dcf1a8f5c7c7d402fc8c4ab0c`.
-
-- Removed stored outputs and metadata
-- Removed inline pip installations
+Original: [Jcortes416/Zero-Shot-Audio-Classification](https://github.com/Jcortes416/Zero-Shot-Audio-Classification), blob `5866a944ab80cd8dcf1a8f5c7c7d402fc8c4ab0c`. Earlier notebook contents are preserved in the source repository and migration commit 85c8e61.

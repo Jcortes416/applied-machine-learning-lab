@@ -1,24 +1,17 @@
 # Machine translation
 
-NLLB multilingual generation.
+NLLB direct generation with explicit French target language token.
 
-## Reproduce locally
+## Execution
 
-Use a separate Python 3.10/3.11 environment. From this directory:
+Use Python 3.11 in a separate virtual environment. Install `requirements.txt`; CPU PyTorch wheels can be installed from https://download.pytorch.org/whl/cpu before the requirements. Speech recognition projects require espeak and ffmpeg. Run from the repository root:
 
 ```sh
-python -m venv .venv
-# Activate the environment for your OS.
-python -m pip install -r requirements.txt
-python -m jupyterlab Experiment.ipynb
+python scripts/run_notebook.py projects/nlp/translation
 ```
 
-**Status:** migrated, runtime unverified. Dependencies are proposed compatibility ranges; model/data downloads may be required. Set ML_ENABLE_UI=1 only for an intentional interactive demo; ML_ENABLE_REMOTE=1 only for intentional remote calls. For long-form speech use ML_AUDIO_FILE. No performance claims are made. Review model/data/tutorial licenses before redistribution.
+The runner executes a fresh kernel, fails on errors, and saves outputs under artifacts/. Model checkpoints are downloaded on first execution. The UI is opt-in; the deployment demo tests a loopback-only server and leaves the original hosted endpoint opt-in. This is a smoke experiment, not a performance benchmark.
 
-## Provenance
+**Validation:** pending successful recorded execution. See GitHub Actions for job results and notebook artifacts.
 
-Original [Translator](https://github.com/Jcortes416/Translator), notebook blob `fea1c096f694a541706ee1147bf00359cf38cf38`.
-
-- Removed stored outputs and metadata
-- Removed inline pip installations
-- Use float32 where bfloat16 was specified
+Original: [Jcortes416/Translator](https://github.com/Jcortes416/Translator), blob `fea1c096f694a541706ee1147bf00359cf38cf38`. Earlier notebook contents are preserved in the source repository and migration commit 85c8e61.

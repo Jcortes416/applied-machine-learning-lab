@@ -2,7 +2,7 @@
 
 A curated portfolio of 17 early applied ML experiments by Jessie Cortes: neural networks, NLP, computer vision, speech and deployment. These are hands-on learning experiments, not claims of original model invention or production readiness.
 
-**Status:** consolidated; execution and publication review pending.
+**Status:** executable smoke demonstrations prepared; see [Notebook validation](https://github.com/Jcortes416/applied-machine-learning-lab/actions/workflows/notebook-validation.yml) for actual execution evidence. Publication review remains pending.
 
 ## Project catalog
 
@@ -52,6 +52,6 @@ A curated portfolio of 17 early applied ML experiments by Jessie Cortes: neural 
 
 Choose a project and follow its README. Use independent Python environments. Dependencies are proposed and not locked; large models and datasets are not bundled.
 
-Run `python scripts/validate_lab.py` for offline structure checks (not model execution).
+Run `python scripts/validate_lab.py` for offline structure and syntax checks. Use `python scripts/run_notebook.py projects/<category>/<project>` to execute one notebook in its own environment. See [validation roadmap](docs/VALIDATION.md) for scope and evidence.
 
 See [provenance](manifest.json), [validation roadmap](docs/VALIDATION.md), and [publication checklist](docs/PUBLICATION.md). Original repositories remain intact. This lab is private pending review.

@@ -1,25 +1,17 @@
 # Hugging Face Spaces integration
 
-Gradio local UI and remote client; service availability unverified.
+Tests a local BLIP caption endpoint via Gradio client; the original remote Space is opt-in and requires an available endpoint.
 
-## Reproduce locally
+## Execution
 
-Use a separate Python 3.10/3.11 environment. From this directory:
+Use Python 3.11 in a separate virtual environment. Install `requirements.txt`; CPU PyTorch wheels can be installed from https://download.pytorch.org/whl/cpu before the requirements. Speech recognition projects require espeak and ffmpeg. Run from the repository root:
 
 ```sh
-python -m venv .venv
-# Activate the environment for your OS.
-python -m pip install -r requirements.txt
-python -m jupyterlab Experiment.ipynb
+python scripts/run_notebook.py projects/deployment/hugging-face-spaces
 ```
 
-**Status:** migrated, runtime unverified. Dependencies are proposed compatibility ranges; model/data downloads may be required. Set ML_ENABLE_UI=1 only for an intentional interactive demo; ML_ENABLE_REMOTE=1 only for intentional remote calls. For long-form speech use ML_AUDIO_FILE. No performance claims are made. Review model/data/tutorial licenses before redistribution.
+The runner executes a fresh kernel, fails on errors, and saves outputs under artifacts/. Model checkpoints are downloaded on first execution. The UI is opt-in; the deployment demo tests a loopback-only server and leaves the original hosted endpoint opt-in. This is a smoke experiment, not a performance benchmark.
 
-## Provenance
+**Validation:** pending successful recorded execution. See GitHub Actions for job results and notebook artifacts.
 
-Original [Hugging-Spaces-Deployment-API](https://github.com/Jcortes416/Hugging-Spaces-Deployment-API), notebook blob `ef3b1349e0bdbf3f643ef44e0dca8d9dce0e7faf`.
-
-- Removed stored outputs and metadata
-- Removed inline pip installations
-- Gradio UI launch opt-in
-- Remote inference opt-in
+Original: [Jcortes416/Hugging-Spaces-Deployment-API](https://github.com/Jcortes416/Hugging-Spaces-Deployment-API), blob `ef3b1349e0bdbf3f643ef44e0dca8d9dce0e7faf`. Earlier notebook contents are preserved in the source repository and migration commit 85c8e61.

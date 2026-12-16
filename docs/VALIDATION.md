@@ -1,9 +1,5 @@
-# Validation roadmap
+# Execution and evidence
 
-1. Validate notebook structure and provenance.
-2. Install each environment; record exact versions and system requirements.
-3. Execute clean kernels with known inputs and timeouts; no automatic UI or hosted calls.
-4. Evaluate with held-out data, appropriate metrics (e.g. WER for ASR) and baselines; review Keras test/validation leakage.
-5. Record commit, model/data revisions, hardware, command, outcomes and failures. Only mark runtime-verified after successful clean execution.
+Run `python scripts/validate_lab.py` for structural and Python syntax checks. Run `python scripts/run_notebook.py projects/<category>/<project>` with its own dependencies installed to execute a notebook in a fresh kernel. For each CI job, inspect the executed notebook, package freeze and result JSON. A passing job means a smoke demonstration ran, not that a model is accurate or production-ready. GitHub-hosted runners require network access and may encounter checkpoint or package changes.
 
-Blockers: missing Keras CSVs, external model/data downloads, legacy APIs, unverified hosted service. No successful inference or accuracy is asserted.
+The original Keras CSVs are missing; the bundled diabetes data is a substitute, not a replication. Speech fixtures are synthetic espeak samples, image fixtures use the bundled astronaut photograph, and CLAP uses a generated tone. The hosted Gradio Space is not automatically called; the loopback API is tested instead. For full evaluation use licensed datasets, fixed checkpoint revisions, held-out metrics, and recorded failures. Do not mark a project passed in the manifest until actual execution evidence is reviewed.

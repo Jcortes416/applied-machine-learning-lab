@@ -1,23 +1,17 @@
 # Image captioning
 
-BLIP caption generation.
+BLIP captioning of the bundled scikit-image astronaut photograph (NASA); no external image URL.
 
-## Reproduce locally
+## Execution
 
-Use a separate Python 3.10/3.11 environment. From this directory:
+Use Python 3.11 in a separate virtual environment. Install `requirements.txt`; CPU PyTorch wheels can be installed from https://download.pytorch.org/whl/cpu before the requirements. Speech recognition projects require espeak and ffmpeg. Run from the repository root:
 
 ```sh
-python -m venv .venv
-# Activate the environment for your OS.
-python -m pip install -r requirements.txt
-python -m jupyterlab Experiment.ipynb
+python scripts/run_notebook.py projects/vision/image-captioning
 ```
 
-**Status:** migrated, runtime unverified. Dependencies are proposed compatibility ranges; model/data downloads may be required. Set ML_ENABLE_UI=1 only for an intentional interactive demo; ML_ENABLE_REMOTE=1 only for intentional remote calls. For long-form speech use ML_AUDIO_FILE. No performance claims are made. Review model/data/tutorial licenses before redistribution.
+The runner executes a fresh kernel, fails on errors, and saves outputs under artifacts/. Model checkpoints are downloaded on first execution. The UI is opt-in; the deployment demo tests a loopback-only server and leaves the original hosted endpoint opt-in. This is a smoke experiment, not a performance benchmark.
 
-## Provenance
+**Validation:** pending successful recorded execution. See GitHub Actions for job results and notebook artifacts.
 
-Original [Image-Caption](https://github.com/Jcortes416/Image-Caption), notebook blob `788b50abca226355d6b035e1cbe409cadb9d4858`.
-
-- Removed stored outputs and metadata
-- Removed inline pip installations
+Original: [Jcortes416/Image-Caption](https://github.com/Jcortes416/Image-Caption), blob `788b50abca226355d6b035e1cbe409cadb9d4858`. Earlier notebook contents are preserved in the source repository and migration commit 85c8e61.
