@@ -1,0 +1,108 @@
+{
+  "run_id": "49892793053",
+  "url": "https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49892793053",
+  "projects": [
+    {
+      "project": "projects/deep-learning/keras-regression",
+      "status": "passed",
+      "seconds": 15.67,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/nlp/conversational-ai",
+      "status": "passed",
+      "seconds": 29.8,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/nlp/sentence-embeddings",
+      "status": "passed",
+      "seconds": 8.66,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/nlp/summarization",
+      "status": "passed",
+      "seconds": 33.38,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/nlp/summarize-translate",
+      "status": "passed",
+      "seconds": 82.19,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/nlp/translation",
+      "status": "passed",
+      "seconds": 55.12,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/vision/image-captioning",
+      "status": "passed",
+      "seconds": 22.68,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/vision/zero-shot-classification",
+      "status": "passed",
+      "seconds": 13.98,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/vision/object-detection",
+      "status": "passed",
+      "seconds": 12.28,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/vision/visual-question-answering",
+      "status": "passed",
+      "seconds": 29.01,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/vision/image-text-retrieval",
+      "status": "passed",
+      "seconds": 20.39,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/audio/whisper-long-form",
+      "status": "passed",
+      "seconds": 36.8,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/audio/whisper-gradio",
+      "status": "passed",
+      "seconds": 35.12,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/audio/whisper-transcription",
+      "status": "passed",
+      "seconds": 28.55,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/audio/text-to-speech",
+      "status": "passed",
+      "seconds": 100.86,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/audio/zero-shot-classification",
+      "status": "passed",
+      "seconds": 16.94,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    },
+    {
+      "project": "projects/deployment/hugging-face-spaces",
+      "status": "passed",
+      "seconds": 34.38,
+      "commit": "7b2070d0ba9c370085a5a93b08609a6168a3e7d4"
+    }
+  ]
+}
