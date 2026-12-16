@@ -15,7 +15,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "0ab0973155dcf01fc03ea36d03feb9d261f2af67",
-      "historical_notebook_url": "https://github.com/Jcortes416/Deep-Learning-Using-Keras/blob/0ab0973155dcf01fc03ea36d03feb9d261f2af67/Deep%20Learning%20Using%20Keras.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Deep-Learning-Using-Keras/blob/0ab0973155dcf01fc03ea36d03feb9d261f2af67/Deep%20Learning%20Using%20Keras.ipynb",
+      "historical_blob_sha": "8982806d3ebf61fbd9fc07be934b34e76543909c",
+      "historical_saved_outputs": 24,
+      "historical_omitted_payloads": 2,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/nlp/conversational-ai",
@@ -32,7 +36,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "350c41b7d16016738509518c15a57ec26bb4229a",
-      "historical_notebook_url": "https://github.com/Jcortes416/Natural-Language-Processing-NLP-/blob/350c41b7d16016738509518c15a57ec26bb4229a/Natural%20Language%20Processing%20(NLP).ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Natural-Language-Processing-NLP-/blob/350c41b7d16016738509518c15a57ec26bb4229a/Natural%20Language%20Processing%20(NLP).ipynb",
+      "historical_blob_sha": "f25d486dde613f41a76fe77c906a32ddce24319b",
+      "historical_saved_outputs": 8,
+      "historical_omitted_payloads": 0,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/nlp/sentence-embeddings",
@@ -49,7 +57,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "42b4d4c33414ad3662b049553e78774553f9d94a",
-      "historical_notebook_url": "https://github.com/Jcortes416/Sentence-Embedding/blob/42b4d4c33414ad3662b049553e78774553f9d94a/Sentence%20Embedding.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Sentence-Embedding/blob/42b4d4c33414ad3662b049553e78774553f9d94a/Sentence%20Embedding.ipynb",
+      "historical_blob_sha": "ae6ade3aed17a1bef674a2235e1d5e86c88a8535",
+      "historical_saved_outputs": 7,
+      "historical_omitted_payloads": 0,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/nlp/summarization",
@@ -66,7 +78,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "e294a4c4617053f0c20bc8bbb0beaed19c0e2942",
-      "historical_notebook_url": "https://github.com/Jcortes416/Summarizer/blob/e294a4c4617053f0c20bc8bbb0beaed19c0e2942/Summerizer.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Summarizer/blob/e294a4c4617053f0c20bc8bbb0beaed19c0e2942/Summerizer.ipynb",
+      "historical_blob_sha": "0fbf9576b97705ad1918166610e05429df9d9203",
+      "historical_saved_outputs": 2,
+      "historical_omitted_payloads": 0,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/nlp/summarize-translate",
@@ -84,7 +100,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "0d3bd10a6988e4b9e311330884229d77d97380c4",
-      "historical_notebook_url": "https://github.com/Jcortes416/Summarizer-to-Translation-Combo/blob/0d3bd10a6988e4b9e311330884229d77d97380c4/Summerizer%20to%20Translation%20Combo.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Summarizer-to-Translation-Combo/blob/0d3bd10a6988e4b9e311330884229d77d97380c4/Summerizer%20to%20Translation%20Combo.ipynb",
+      "historical_blob_sha": "34c32716448a3a878367d34ac9219b37e1b18629",
+      "historical_saved_outputs": 5,
+      "historical_omitted_payloads": 0,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/nlp/translation",
@@ -101,7 +121,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "ebb7b0a4b8e3aa689de78959687f0081cc376b51",
-      "historical_notebook_url": "https://github.com/Jcortes416/Translator/blob/ebb7b0a4b8e3aa689de78959687f0081cc376b51/Translator.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Translator/blob/ebb7b0a4b8e3aa689de78959687f0081cc376b51/Translator.ipynb",
+      "historical_blob_sha": "5ec725b17a3ee144fb94393cc6ffefd00af5e7b3",
+      "historical_saved_outputs": 9,
+      "historical_omitted_payloads": 0,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/vision/image-captioning",
@@ -117,7 +141,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "67406e84f09c936955e89698064db0fe012166f7",
-      "historical_notebook_url": "https://github.com/Jcortes416/Image-Caption/blob/67406e84f09c936955e89698064db0fe012166f7/Image%20Caption.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Image-Caption/blob/67406e84f09c936955e89698064db0fe012166f7/Image%20Caption.ipynb",
+      "historical_blob_sha": "42668d2cc6484cc75cd4e31479495de09aeaf705",
+      "historical_saved_outputs": 10,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/vision/zero-shot-classification",
@@ -133,7 +161,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "a579f415aa320d30e4928655d40ff7c91b9336de",
-      "historical_notebook_url": "https://github.com/Jcortes416/Image-Classification-Zero-Shot-/blob/a579f415aa320d30e4928655d40ff7c91b9336de/Image%20Classification%20(Zero%20Shot).ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Image-Classification-Zero-Shot-/blob/a579f415aa320d30e4928655d40ff7c91b9336de/Image%20Classification%20(Zero%20Shot).ipynb",
+      "historical_blob_sha": "a8b6e91c9ba912deb664327803576f3a4a5ff066",
+      "historical_saved_outputs": 10,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/vision/object-detection",
@@ -150,7 +182,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "982ae4b1d7b1d9d3884afcb4f19958c9b4576d07",
-      "historical_notebook_url": "https://github.com/Jcortes416/Image-Object-Detection/blob/982ae4b1d7b1d9d3884afcb4f19958c9b4576d07/Image%20Object%20Detection.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Image-Object-Detection/blob/982ae4b1d7b1d9d3884afcb4f19958c9b4576d07/Image%20Object%20Detection.ipynb",
+      "historical_blob_sha": "255e80d9a7371ba65f3f4b0b560cecdeb482d10d",
+      "historical_saved_outputs": 18,
+      "historical_omitted_payloads": 2,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/vision/visual-question-answering",
@@ -166,7 +202,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "902ca4f3bd1a1e1452a640304c6c0da0569fd205",
-      "historical_notebook_url": "https://github.com/Jcortes416/Image-QA/blob/902ca4f3bd1a1e1452a640304c6c0da0569fd205/Image%20QA.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Image-QA/blob/902ca4f3bd1a1e1452a640304c6c0da0569fd205/Image%20QA.ipynb",
+      "historical_blob_sha": "b6a05181003b4d66db6a56bd05002b602c3574d2",
+      "historical_saved_outputs": 6,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/vision/image-text-retrieval",
@@ -182,7 +222,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "d848f0fa414981ed891df101e71efb33c662c75b",
-      "historical_notebook_url": "https://github.com/Jcortes416/Image-Retrieval/blob/d848f0fa414981ed891df101e71efb33c662c75b/Image%20Retrival.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Image-Retrieval/blob/d848f0fa414981ed891df101e71efb33c662c75b/Image%20Retrival.ipynb",
+      "historical_blob_sha": "0decd3c3fef61935974f9c0e33a8ac3074e73eea",
+      "historical_saved_outputs": 6,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/audio/whisper-long-form",
@@ -200,7 +244,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "a6ae6d2f21c40f9008ad74c2a935122168b961fb",
-      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Long-Text-Demo/blob/a6ae6d2f21c40f9008ad74c2a935122168b961fb/Auto%20Speech%20Recognition%20LONG%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Long-Text-Demo/blob/a6ae6d2f21c40f9008ad74c2a935122168b961fb/Auto%20Speech%20Recognition%20LONG%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb",
+      "historical_blob_sha": "d4380094a94d72fcecbd2fbe2b6b2b896824d363",
+      "historical_saved_outputs": 41,
+      "historical_omitted_payloads": 5,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/audio/whisper-gradio",
@@ -217,7 +265,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "1042d113006ad4dff4bf8018f8a6911e33af1da0",
-      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Text-with-DEMO/blob/1042d113006ad4dff4bf8018f8a6911e33af1da0/Auto%20Speech%20Recognition%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Text-with-DEMO/blob/1042d113006ad4dff4bf8018f8a6911e33af1da0/Auto%20Speech%20Recognition%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb",
+      "historical_blob_sha": "1c87adf8ec15ae4d78fe64484c0dd242b368f380",
+      "historical_saved_outputs": 23,
+      "historical_omitted_payloads": 2,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/audio/whisper-transcription",
@@ -234,7 +286,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "1e89f3d18cf3ee6d1d513c42d8ff87955a9aa1ef",
-      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-with-Whisper/blob/1e89f3d18cf3ee6d1d513c42d8ff87955a9aa1ef/Auto%20Speech%20Recgnition%20(Whisper%20Speech%20to%20Text).ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Auto-Speech-Recognition-with-Whisper/blob/1e89f3d18cf3ee6d1d513c42d8ff87955a9aa1ef/Auto%20Speech%20Recgnition%20(Whisper%20Speech%20to%20Text).ipynb",
+      "historical_blob_sha": "f0964503ebe79fec352ac66c783493495db5f286",
+      "historical_saved_outputs": 21,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/audio/text-to-speech",
@@ -250,7 +306,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "18de257299282fbfedd291d923ab3d49a97b6d87",
-      "historical_notebook_url": "https://github.com/Jcortes416/Text-to-Speech/blob/18de257299282fbfedd291d923ab3d49a97b6d87/Text%20to%20Speech.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Text-to-Speech/blob/18de257299282fbfedd291d923ab3d49a97b6d87/Text%20to%20Speech.ipynb",
+      "historical_blob_sha": "c4e16e63f6921ae1562275eccee2a991f2b254f9",
+      "historical_saved_outputs": 4,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/audio/zero-shot-classification",
@@ -266,7 +326,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "c97400d1a46ec9c5fd3ca40e023d12297754dd10",
-      "historical_notebook_url": "https://github.com/Jcortes416/Zero-Shot-Audio-Classification/blob/c97400d1a46ec9c5fd3ca40e023d12297754dd10/Audio%20Classsification%20(Zero%20Shot).ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Zero-Shot-Audio-Classification/blob/c97400d1a46ec9c5fd3ca40e023d12297754dd10/Audio%20Classsification%20(Zero%20Shot).ipynb",
+      "historical_blob_sha": "59e50eca0fb0e4181d3f57d0cd239a765c3bbf19",
+      "historical_saved_outputs": 20,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     },
     {
       "path": "projects/deployment/hugging-face-spaces",
@@ -284,7 +348,11 @@
         "Reworked as self-contained executable smoke demonstration; original retained in source repository and previous commit"
       ],
       "historical_commit": "cb35c85665cfad6fde050e3f43ec9024c4ad2919",
-      "historical_notebook_url": "https://github.com/Jcortes416/Hugging-Spaces-Deployment-API/blob/cb35c85665cfad6fde050e3f43ec9024c4ad2919/Hugging%20Spaces%20Deployment%20API.ipynb"
+      "historical_notebook_url": "https://github.com/Jcortes416/Hugging-Spaces-Deployment-API/blob/cb35c85665cfad6fde050e3f43ec9024c4ad2919/Hugging%20Spaces%20Deployment%20API.ipynb",
+      "historical_blob_sha": "843ab01bc4b55481d44274feb42d592c1ac72829",
+      "historical_saved_outputs": 5,
+      "historical_omitted_payloads": 1,
+      "historical_restoration": "historical cells and render-safe saved outputs"
     }
   ]
 }
