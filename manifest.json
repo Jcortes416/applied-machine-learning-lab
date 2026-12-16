@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "path": "projects/deep-learning/keras-regression",
+      "title": "Keras regression",
+      "source_repository": "Jcortes416/Deep-Learning-Using-Keras",
+      "source_notebook": "Deep Learning Using Keras.ipynb",
+      "source_blob_sha": "18b8f6d07b9ce0a0a63ba9cb45ed2e1907fc763d",
+      "status": "runtime-unverified",
+      "notes": "CSV inputs absent; validation/test separation needs review.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/nlp/conversational-ai",
+      "title": "Conversational AI",
+      "source_repository": "Jcortes416/Natural-Language-Processing-NLP-",
+      "source_notebook": "Natural Language Processing (NLP).ipynb",
+      "source_blob_sha": "a906a090f8673a90595463fcbb7ec6a9ddfda0e4",
+      "status": "runtime-unverified",
+      "notes": "Legacy BlenderBot conversation API; proposed compatibility environment.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Use float32 where bfloat16 was specified"
+      ]
+    },
+    {
+      "path": "projects/nlp/sentence-embeddings",
+      "title": "Sentence embeddings",
+      "source_repository": "Jcortes416/Sentence-Embedding",
+      "source_notebook": "Sentence Embedding.ipynb",
+      "source_blob_sha": "b4e6c47520a87d4718dbd6216df52b474ec77564",
+      "status": "runtime-unverified",
+      "notes": "MiniLM cosine similarity.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Use float32 where bfloat16 was specified"
+      ]
+    },
+    {
+      "path": "projects/nlp/summarization",
+      "title": "Text summarization",
+      "source_repository": "Jcortes416/Summarizer",
+      "source_notebook": "Summerizer.ipynb",
+      "source_blob_sha": "a9f5dc95753bf07c29847a9f319faeac6abfd8df",
+      "status": "runtime-unverified",
+      "notes": "BART generation.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Use float32 where bfloat16 was specified"
+      ]
+    },
+    {
+      "path": "projects/nlp/summarize-translate",
+      "title": "Summarization and translation",
+      "source_repository": "Jcortes416/Summarizer-to-Translation-Combo",
+      "source_notebook": "Summerizer to Translation Combo.ipynb",
+      "source_blob_sha": "375b8b5f6030315d929b968e3852d6009b382406",
+      "status": "runtime-unverified",
+      "notes": "BART and NLLB pipeline.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Translate generated summary",
+        "Use float32 where bfloat16 was specified"
+      ]
+    },
+    {
+      "path": "projects/nlp/translation",
+      "title": "Machine translation",
+      "source_repository": "Jcortes416/Translator",
+      "source_notebook": "Translator.ipynb",
+      "source_blob_sha": "fea1c096f694a541706ee1147bf00359cf38cf38",
+      "status": "runtime-unverified",
+      "notes": "NLLB multilingual generation.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Use float32 where bfloat16 was specified"
+      ]
+    },
+    {
+      "path": "projects/vision/image-captioning",
+      "title": "Image captioning",
+      "source_repository": "Jcortes416/Image-Caption",
+      "source_notebook": "Image Caption.ipynb",
+      "source_blob_sha": "788b50abca226355d6b035e1cbe409cadb9d4858",
+      "status": "runtime-unverified",
+      "notes": "BLIP caption generation.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/vision/zero-shot-classification",
+      "title": "Zero-shot image classification",
+      "source_repository": "Jcortes416/Image-Classification-Zero-Shot-",
+      "source_notebook": "Image Classification (Zero Shot).ipynb",
+      "source_blob_sha": "eb3d510f2cc61f87b9d1e20c8b319dc25addd362",
+      "status": "runtime-unverified",
+      "notes": "CLIP candidate-label ranking.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/vision/object-detection",
+      "title": "Object detection",
+      "source_repository": "Jcortes416/Image-Object-Detection",
+      "source_notebook": "Image Object Detection.ipynb",
+      "source_blob_sha": "b4e3b5cfd84c5ddbb730bfca7bd0e2b079b4e54c",
+      "status": "runtime-unverified",
+      "notes": "DETR bounding boxes.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Default font fallback"
+      ]
+    },
+    {
+      "path": "projects/vision/visual-question-answering",
+      "title": "Visual question answering",
+      "source_repository": "Jcortes416/Image-QA",
+      "source_notebook": "Image QA.ipynb",
+      "source_blob_sha": "77c62cd0c06e6a1e9042a5a0805ded9894c7d1df",
+      "status": "runtime-unverified",
+      "notes": "BLIP question answering.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/vision/image-text-retrieval",
+      "title": "Image-text matching",
+      "source_repository": "Jcortes416/Image-Retrieval",
+      "source_notebook": "Image Retrival.ipynb",
+      "source_blob_sha": "08df2f013778bcecdd902c03ee69e389caca7429",
+      "status": "runtime-unverified",
+      "notes": "BLIP single-pair matching, not a retrieval benchmark.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/audio/whisper-long-form",
+      "title": "Long-form speech recognition",
+      "source_repository": "Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Long-Text-Demo",
+      "source_notebook": "Auto Speech Recognition LONG (Whisper Speech to Text) with DEMO.ipynb",
+      "source_blob_sha": "77dfcdca6a16c54347499f8c56631acabc38e2d9",
+      "status": "runtime-unverified",
+      "notes": "Whisper timestamps, chunking and Gradio; local audio required.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Configurable audio input",
+        "Gradio UI launch opt-in"
+      ]
+    },
+    {
+      "path": "projects/audio/whisper-gradio",
+      "title": "Speech recognition UI",
+      "source_repository": "Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Text-with-DEMO",
+      "source_notebook": "Auto Speech Recognition (Whisper Speech to Text) with DEMO.ipynb",
+      "source_blob_sha": "2c90b52030ece4a2065c00d25d069c628ecd6e54",
+      "status": "runtime-unverified",
+      "notes": "Whisper microphone/upload UI.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Gradio UI launch opt-in"
+      ]
+    },
+    {
+      "path": "projects/audio/whisper-transcription",
+      "title": "Speech transcription",
+      "source_repository": "Jcortes416/Auto-Speech-Recognition-with-Whisper",
+      "source_notebook": "Auto Speech Recgnition (Whisper Speech to Text).ipynb",
+      "source_blob_sha": "c122e451fcd18fd99bc14f49e70cdc0e042ef2f1",
+      "status": "runtime-unverified",
+      "notes": "Distil-Whisper inference.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Gradio UI launch opt-in"
+      ]
+    },
+    {
+      "path": "projects/audio/text-to-speech",
+      "title": "Text-to-speech",
+      "source_repository": "Jcortes416/Text-to-Speech",
+      "source_notebook": "Text to Speech.ipynb",
+      "source_blob_sha": "708ac870e43135e58d19d5745af6821a8e046900",
+      "status": "runtime-unverified",
+      "notes": "Bark audio generation.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/audio/zero-shot-classification",
+      "title": "Zero-shot audio classification",
+      "source_repository": "Jcortes416/Zero-Shot-Audio-Classification",
+      "source_notebook": "Audio Classsification (Zero Shot).ipynb",
+      "source_blob_sha": "5866a944ab80cd8dcf1a8f5c7c7d402fc8c4ab0c",
+      "status": "runtime-unverified",
+      "notes": "CLAP audio scoring.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations"
+      ]
+    },
+    {
+      "path": "projects/deployment/hugging-face-spaces",
+      "title": "Hugging Face Spaces integration",
+      "source_repository": "Jcortes416/Hugging-Spaces-Deployment-API",
+      "source_notebook": "Hugging Spaces Deployment API.ipynb",
+      "source_blob_sha": "ef3b1349e0bdbf3f643ef44e0dca8d9dce0e7faf",
+      "status": "runtime-unverified",
+      "notes": "Gradio local UI and remote client; service availability unverified.",
+      "changes": [
+        "Removed stored outputs and metadata",
+        "Removed inline pip installations",
+        "Gradio UI launch opt-in",
+        "Remote inference opt-in"
+      ]
+    }
+  ]
+}

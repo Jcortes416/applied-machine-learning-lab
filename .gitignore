@@ -1,0 +1,13 @@
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+.env
+.env.*
+data/
+outputs/
+artifacts/
+*.safetensors
+*.pt
+*.ckpt
+*.wav
