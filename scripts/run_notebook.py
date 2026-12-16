@@ -20,7 +20,7 @@ if args.project not in {p["path"] for p in manifest}:
 project = ROOT / args.project
 out = ROOT / "artifacts" / args.project.removeprefix("projects/")
 out.mkdir(parents=True,exist_ok=True)
-nb = nbformat.read(project/"Experiment.ipynb",as_version=4)
+nb = nbformat.read(project/"SmokeTest.ipynb",as_version=4)
 nbformat.validate(nb)
 os.environ.setdefault("GRADIO_ANALYTICS_ENABLED","False")
 os.environ.setdefault("TOKENIZERS_PARALLELISM","false")

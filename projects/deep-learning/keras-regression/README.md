@@ -2,16 +2,17 @@
 
 The original CSV files are unavailable. Uses scikit-learn's bundled diabetes regression dataset as a reproducible substitute, comparing three dense architectures against a mean baseline. Test data is excluded from training and validation.
 
-## Execution
+## Notebooks
 
-Use Python 3.11 in a separate virtual environment. Install `requirements.txt`; CPU PyTorch wheels can be installed from https://download.pytorch.org/whl/cpu before the requirements. Speech recognition projects require espeak and ffmpeg. Run from the repository root:
+- [Experiment.ipynb](Experiment.ipynb): restored full original-style exploration (not the abbreviated smoke test). Historical source and newer validation are distinct.
+- [Original 2024–2025 notebook with saved outputs](https://github.com/Jcortes416/Deep-Learning-Using-Keras/blob/0ab0973155dcf01fc03ea36d03feb9d261f2af67/Deep%20Learning%20Using%20Keras.ipynb): original historical Git revision, including its original execution evidence where recorded.
+- [SmokeTest.ipynb](SmokeTest.ipynb): isolated modern reproducibility check; it does not replace the original experiment.
+- [Executed smoke notebook and evidence](../../../../evidence/deep-learning/keras-regression/executed.ipynb) (available after CI publication).
+
+## Verification
+
+First CI run: [passed](https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49717030621). Smoke results are not a full rerun of the historical notebook. Original datasets and dependencies may differ. Use Python 3.11 and the project requirements for the smoke test. Historical environment and output rights require review before publication.
 
 ```sh
 python scripts/run_notebook.py projects/deep-learning/keras-regression
 ```
-
-The runner executes a fresh kernel, fails on errors, and saves outputs under artifacts/. Model checkpoints are downloaded on first execution. The UI is opt-in; the deployment demo tests a loopback-only server and leaves the original hosted endpoint opt-in. This is a smoke experiment, not a performance benchmark.
-
-**Validation:** pending successful recorded execution. See GitHub Actions for job results and notebook artifacts.
-
-Original: [Jcortes416/Deep-Learning-Using-Keras](https://github.com/Jcortes416/Deep-Learning-Using-Keras), blob `18b8f6d07b9ce0a0a63ba9cb45ed2e1907fc763d`. Earlier notebook contents are preserved in the source repository and migration commit 85c8e61.

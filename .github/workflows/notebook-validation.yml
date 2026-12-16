@@ -4,7 +4,8 @@ on:
   push:
     branches: [main]
     paths:
-      - 'projects/**'
+      - 'projects/**/SmokeTest.ipynb'
+      - 'projects/**/requirements.txt'
       - 'scripts/**'
       - 'manifest.json'
       - '.github/workflows/notebook-validation.yml'
@@ -99,3 +100,31 @@ jobs:
           path: artifacts/
           if-no-files-found: warn
           retention-days: 14
+
+  publish-evidence:
+    if: always() && !cancelled() && github.ref == 'refs/heads/main'
+    needs: [structure, execute]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install 'nbformat>=5.10,<6'
+      - uses: actions/download-artifact@v4
+        with:
+          path: downloaded
+      - name: Publish actual notebook outputs
+        run: |
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA" || { echo "Branch moved; preserve artifacts without overwriting newer work"; exit 0; }
+          mkdir -p evidence
+          python scripts/publish_evidence.py
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add evidence/ 'projects/**/Experiment.ipynb'
+          git diff --cached --quiet || git commit -m "Record executed notebook evidence for run $GITHUB_RUN_ID"
+          git push origin HEAD:main

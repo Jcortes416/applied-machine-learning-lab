@@ -1,57 +1,31 @@
 # Applied Machine Learning Lab
 
-A curated portfolio of 17 early applied ML experiments by Jessie Cortes: neural networks, NLP, computer vision, speech and deployment. These are hands-on learning experiments, not claims of original model invention or production readiness.
+Jessie Cortes's original applied ML notebook portfolio, with original explorations preserved and modern reproducibility checks kept separate. The 17 projects cover neural networks, NLP, computer vision, speech and deployment.
 
-**Status:** executable smoke demonstrations prepared; see [Notebook validation](https://github.com/Jcortes416/applied-machine-learning-lab/actions/workflows/notebook-validation.yml) for actual execution evidence. Publication review remains pending.
+## Portfolio
 
-## Project catalog
+| Project | Original notebook | Modern smoke test | Historical source |
+| --- | --- | --- | --- |
+| Keras regression | [Notebook](projects/deep-learning/keras-regression/Experiment.ipynb) | [Smoke test](projects/deep-learning/keras-regression/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Deep-Learning-Using-Keras/blob/0ab0973155dcf01fc03ea36d03feb9d261f2af67/Deep%20Learning%20Using%20Keras.ipynb) |
+| Conversational AI | [Notebook](projects/nlp/conversational-ai/Experiment.ipynb) | [Smoke test](projects/nlp/conversational-ai/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Natural-Language-Processing-NLP-/blob/350c41b7d16016738509518c15a57ec26bb4229a/Natural%20Language%20Processing%20(NLP).ipynb) |
+| Sentence embeddings | [Notebook](projects/nlp/sentence-embeddings/Experiment.ipynb) | [Smoke test](projects/nlp/sentence-embeddings/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Sentence-Embedding/blob/42b4d4c33414ad3662b049553e78774553f9d94a/Sentence%20Embedding.ipynb) |
+| Text summarization | [Notebook](projects/nlp/summarization/Experiment.ipynb) | [Smoke test](projects/nlp/summarization/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Summarizer/blob/e294a4c4617053f0c20bc8bbb0beaed19c0e2942/Summerizer.ipynb) |
+| Summarization and translation | [Notebook](projects/nlp/summarize-translate/Experiment.ipynb) | [Smoke test](projects/nlp/summarize-translate/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Summarizer-to-Translation-Combo/blob/0d3bd10a6988e4b9e311330884229d77d97380c4/Summerizer%20to%20Translation%20Combo.ipynb) |
+| Machine translation | [Notebook](projects/nlp/translation/Experiment.ipynb) | [Smoke test](projects/nlp/translation/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Translator/blob/ebb7b0a4b8e3aa689de78959687f0081cc376b51/Translator.ipynb) |
+| Image captioning | [Notebook](projects/vision/image-captioning/Experiment.ipynb) | [Smoke test](projects/vision/image-captioning/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Image-Caption/blob/67406e84f09c936955e89698064db0fe012166f7/Image%20Caption.ipynb) |
+| Zero-shot image classification | [Notebook](projects/vision/zero-shot-classification/Experiment.ipynb) | [Smoke test](projects/vision/zero-shot-classification/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Image-Classification-Zero-Shot-/blob/a579f415aa320d30e4928655d40ff7c91b9336de/Image%20Classification%20(Zero%20Shot).ipynb) |
+| Object detection | [Notebook](projects/vision/object-detection/Experiment.ipynb) | [Smoke test](projects/vision/object-detection/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Image-Object-Detection/blob/982ae4b1d7b1d9d3884afcb4f19958c9b4576d07/Image%20Object%20Detection.ipynb) |
+| Visual question answering | [Notebook](projects/vision/visual-question-answering/Experiment.ipynb) | [Smoke test](projects/vision/visual-question-answering/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Image-QA/blob/902ca4f3bd1a1e1452a640304c6c0da0569fd205/Image%20QA.ipynb) |
+| Image-text matching | [Notebook](projects/vision/image-text-retrieval/Experiment.ipynb) | [Smoke test](projects/vision/image-text-retrieval/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Image-Retrieval/blob/d848f0fa414981ed891df101e71efb33c662c75b/Image%20Retrival.ipynb) |
+| Long-form speech recognition | [Notebook](projects/audio/whisper-long-form/Experiment.ipynb) | [Smoke test](projects/audio/whisper-long-form/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Long-Text-Demo/blob/a6ae6d2f21c40f9008ad74c2a935122168b961fb/Auto%20Speech%20Recognition%20LONG%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb) |
+| Speech recognition UI | [Notebook](projects/audio/whisper-gradio/Experiment.ipynb) | [Smoke test](projects/audio/whisper-gradio/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Auto-Speech-Recognition-Whisper-Speech-to-Text-with-DEMO/blob/1042d113006ad4dff4bf8018f8a6911e33af1da0/Auto%20Speech%20Recognition%20(Whisper%20Speech%20to%20Text)%20with%20DEMO.ipynb) |
+| Speech transcription | [Notebook](projects/audio/whisper-transcription/Experiment.ipynb) | [Smoke test](projects/audio/whisper-transcription/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Auto-Speech-Recognition-with-Whisper/blob/1e89f3d18cf3ee6d1d513c42d8ff87955a9aa1ef/Auto%20Speech%20Recgnition%20(Whisper%20Speech%20to%20Text).ipynb) |
+| Text-to-speech | [Notebook](projects/audio/text-to-speech/Experiment.ipynb) | [Smoke test](projects/audio/text-to-speech/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Text-to-Speech/blob/18de257299282fbfedd291d923ab3d49a97b6d87/Text%20to%20Speech.ipynb) |
+| Zero-shot audio classification | [Notebook](projects/audio/zero-shot-classification/Experiment.ipynb) | [Smoke test](projects/audio/zero-shot-classification/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Zero-Shot-Audio-Classification/blob/c97400d1a46ec9c5fd3ca40e023d12297754dd10/Audio%20Classsification%20(Zero%20Shot).ipynb) |
+| Hugging Face Spaces integration | [Notebook](projects/deployment/hugging-face-spaces/Experiment.ipynb) | [Smoke test](projects/deployment/hugging-face-spaces/SmokeTest.ipynb) | [Historical revision](https://github.com/Jcortes416/Hugging-Spaces-Deployment-API/blob/cb35c85665cfad6fde050e3f43ec9024c4ad2919/Hugging%20Spaces%20Deployment%20API.ipynb) |
 
-### Deep learning
+## Evidence
 
-| Project | Focus |
-| --- | --- |
-| [Keras regression](projects/deep-learning/keras-regression/) | CSV inputs absent; validation/test separation needs review. |
+[First execution run](https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49717030621): 13 passed, four audio tests failed. Resampling and CLAP input fixes applied; rerun pending. New CI saves executed notebooks and appends their genuine outputs to the historical-style portfolio notebook under a distinct reproducibility evidence section. See [Actions](https://github.com/Jcortes416/applied-machine-learning-lab/actions/workflows/notebook-validation.yml) and [evidence](evidence/) after publication. Passing smoke tests do not establish that every historical cell was rerun, nor model accuracy.
 
-### Natural language processing
-
-| Project | Focus |
-| --- | --- |
-| [Conversational AI](projects/nlp/conversational-ai/) | Legacy BlenderBot conversation API; proposed compatibility environment. |
-| [Sentence embeddings](projects/nlp/sentence-embeddings/) | MiniLM cosine similarity. |
-| [Text summarization](projects/nlp/summarization/) | BART generation. |
-| [Summarization and translation](projects/nlp/summarize-translate/) | BART and NLLB pipeline. |
-| [Machine translation](projects/nlp/translation/) | NLLB multilingual generation. |
-
-### Computer vision
-
-| Project | Focus |
-| --- | --- |
-| [Image captioning](projects/vision/image-captioning/) | BLIP caption generation. |
-| [Zero-shot image classification](projects/vision/zero-shot-classification/) | CLIP candidate-label ranking. |
-| [Object detection](projects/vision/object-detection/) | DETR bounding boxes. |
-| [Visual question answering](projects/vision/visual-question-answering/) | BLIP question answering. |
-| [Image-text matching](projects/vision/image-text-retrieval/) | BLIP single-pair matching, not a retrieval benchmark. |
-
-### Speech and audio
-
-| Project | Focus |
-| --- | --- |
-| [Long-form speech recognition](projects/audio/whisper-long-form/) | Whisper timestamps, chunking and Gradio; local audio required. |
-| [Speech recognition UI](projects/audio/whisper-gradio/) | Whisper microphone/upload UI. |
-| [Speech transcription](projects/audio/whisper-transcription/) | Distil-Whisper inference. |
-| [Text-to-speech](projects/audio/text-to-speech/) | Bark audio generation. |
-| [Zero-shot audio classification](projects/audio/zero-shot-classification/) | CLAP audio scoring. |
-
-### Deployment
-
-| Project | Focus |
-| --- | --- |
-| [Hugging Face Spaces integration](projects/deployment/hugging-face-spaces/) | Gradio local UI and remote client; service availability unverified. |
-
-## Reproduce
-
-Choose a project and follow its README. Use independent Python environments. Dependencies are proposed and not locked; large models and datasets are not bundled.
-
-Run `python scripts/validate_lab.py` for offline structure and syntax checks. Use `python scripts/run_notebook.py projects/<category>/<project>` to execute one notebook in its own environment. See [validation roadmap](docs/VALIDATION.md) for scope and evidence.
-
-See [provenance](manifest.json), [validation roadmap](docs/VALIDATION.md), and [publication checklist](docs/PUBLICATION.md). Original repositories remain intact. This lab is private pending review.
+[Provenance](manifest.json) · [Validation roadmap](docs/VALIDATION.md) · [Publication review](docs/PUBLICATION.md). This repository remains private.
