@@ -2,6 +2,10 @@
 
 Jessie Cortes's original applied ML notebook portfolio, with original explorations preserved and modern reproducibility checks kept separate. The 17 projects cover neural networks, NLP, computer vision, speech and deployment.
 
+## AI certification coursework
+
+[Explore Deep Learning and School AI coursework](coursework/README.md), including image transfer learning, retrieval, generative models, and a lecture-assistant capstone.
+
 ## Portfolio
 
 | Project | Original notebook | Modern smoke test | Historical source |
@@ -28,4 +32,4 @@ Jessie Cortes's original applied ML notebook portfolio, with original exploratio
 
 [First execution run](https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49717030621): 13 passed, four audio tests failed. Resampling and CLAP input fixes applied; rerun pending. New CI saves executed notebooks and appends their genuine outputs to the historical-style portfolio notebook under a distinct reproducibility evidence section. See [Actions](https://github.com/Jcortes416/applied-machine-learning-lab/actions/workflows/notebook-validation.yml) and [evidence](evidence/) after publication. Passing smoke tests do not establish that every historical cell was rerun, nor model accuracy.
 
-[Provenance](manifest.json) · [Validation roadmap](docs/VALIDATION.md) · [Publication review](docs/PUBLICATION.md). This repository remains private.
+[Provenance](manifest.json) · [Validation roadmap](docs/VALIDATION.md) · [Publication review](docs/PUBLICATION.md).
