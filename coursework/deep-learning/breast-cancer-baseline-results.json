@@ -1,0 +1,97 @@
+{
+  "evidence_type": "new_independent_benchmark_not_historical_lstm",
+  "dataset": "scikit-learn bundled Wisconsin Diagnostic Breast Cancer",
+  "samples": 569,
+  "features": 30,
+  "train_samples": 398,
+  "test_samples": 171,
+  "test_malignant": 64,
+  "split": "stratified 70/30, seed 42; 5-fold stratified CV on training only; fixed models; default decision thresholds",
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.8.0"
+  },
+  "selected_by_development_cv_roc_auc": "logistic_regression",
+  "models": {
+    "majority_prior": {
+      "cv_roc_auc_mean": 0.5,
+      "cv_roc_auc_std": 0.0,
+      "cv_roc_auc_folds": [
+        0.5,
+        0.5,
+        0.5,
+        0.5,
+        0.5
+      ],
+      "held_out": {
+        "accuracy": 0.6257309941520468,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.5,
+        "malignant_precision": 0.0,
+        "malignant_recall": 0.0,
+        "malignant_f1": 0.0,
+        "specificity": 1.0,
+        "confusion_matrix": {
+          "tn": 107,
+          "fp": 0,
+          "fn": 64,
+          "tp": 0
+        }
+      }
+    },
+    "logistic_regression": {
+      "cv_roc_auc_mean": 0.9925563218390805,
+      "cv_roc_auc_std": 0.00635305812991355,
+      "cv_roc_auc_folds": [
+        0.996,
+        0.9966666666666667,
+        0.9866666666666667,
+        1.0,
+        0.9834482758620691
+      ],
+      "held_out": {
+        "accuracy": 0.9707602339181286,
+        "balanced_accuracy": 0.9640771028037383,
+        "roc_auc": 0.997517523364486,
+        "malignant_precision": 0.9836065573770492,
+        "malignant_recall": 0.9375,
+        "malignant_f1": 0.96,
+        "specificity": 0.9906542056074766,
+        "confusion_matrix": {
+          "tn": 106,
+          "fp": 1,
+          "fn": 4,
+          "tp": 60
+        }
+      }
+    },
+    "mlp_32_16": {
+      "cv_roc_auc_mean": 0.9918758620689656,
+      "cv_roc_auc_std": 0.005311361797431583,
+      "cv_roc_auc_folds": [
+        0.9986666666666667,
+        0.996,
+        0.9833333333333334,
+        0.9917241379310344,
+        0.9896551724137931
+      ],
+      "held_out": {
+        "accuracy": 0.9532163742690059,
+        "balanced_accuracy": 0.9406396028037383,
+        "roc_auc": 0.9824766355140188,
+        "malignant_precision": 0.9827586206896551,
+        "malignant_recall": 0.890625,
+        "malignant_f1": 0.9344262295081968,
+        "specificity": 0.9906542056074766,
+        "confusion_matrix": {
+          "tn": 106,
+          "fp": 1,
+          "fn": 7,
+          "tp": 57
+        }
+      }
+    }
+  },
+  "limitations": "Single public dataset and split; no external validation or clinical applicability. Not directly comparable to historical unseeded LSTM split."
+}
