@@ -1,6 +1,6 @@
 # Certification project benchmark ledger
 
-Jessie Cortes · Recorded historical course experiments and subsequent independent checks
+Jessie Cortes · [Artificial Intelligence Certificate](https://learn.utoronto.ca/programs-courses/certificates/artificial-intelligence) — University of Toronto, School of Continuing Studies (coursework undertaken in 2024) · Recorded historical course experiments and subsequent independent checks
 
 The numbers in this ledger are transcribed from actual saved code-cell outputs in the uploaded coursework, unless explicitly described as notebook narrative or a new run. Cell indices are zero-based positions in the archived notebook JSON (including Markdown cells). Scores are not equivalent across different tasks/datasets. Original notebooks are preserved in the archive; the portfolio does not redistribute raw credential material, course instructions or training data.
 
