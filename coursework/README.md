@@ -24,6 +24,13 @@ The coursework notes distinguish historical experiments from new, small checks. 
 
 ## Run the examples
 
-Open the notebooks with a Python 3 Jupyter kernel and run cells from top to bottom. The nearest-neighbor example uses NumPy. The retrieval example uses NumPy and scikit-learn. The two architecture notebooks use TensorFlow and Keras.
+Use Python 3.11 in a virtual environment. From the repository root, with that environment activated:
 
-The nearest-neighbor and TF-IDF examples were executed on their bundled synthetic fixtures. The TF-IDF check ranked the exact-match document first and produced equal zero scores on a related query without shared words. All four notebooks passed syntax checks. The original training datasets and historical metrics are outside the scope of these checks.
+```sh
+python -m pip install -r coursework/requirements.txt
+python -m jupyterlab
+```
+
+Open a notebook under `coursework/`, select the Python 3 kernel from that environment, and run all cells. The examples use small local fixtures or construct models with randomly initialized weights. Installing packages requires network access. Running the notebooks requires no course data, credentials, model downloads, or GPU.
+
+All four notebooks completed in fresh Jupyter kernels on Windows with Python 3.11.9, NumPy 1.26.4, scikit-learn 1.6.1, TensorFlow CPU 2.16.2, and Keras 3.16.0. The TensorFlow checks verify model construction and a synthetic forward pass.

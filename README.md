@@ -6,6 +6,10 @@ Jessie Cortes's original applied ML notebook portfolio, with original exploratio
 
 [Explore Deep Learning and School AI coursework](coursework/README.md), including image transfer learning, retrieval, generative models, and a lecture-assistant capstone.
 
+## Run the notebooks
+
+The [certification coursework](coursework/README.md#run-the-examples) includes a Python 3.11 setup and four standalone examples. For the 17 earlier projects, each project page links to the runnable `SmokeTest.ipynb` and its dependencies. The original `Experiment.ipynb` notebooks preserve the learning experiments and may need older environments, local data or media, Colab, model downloads, or external services.
+
 ## Portfolio
 
 | Project | Original notebook | Modern smoke test | Historical source |
@@ -30,6 +34,6 @@ Jessie Cortes's original applied ML notebook portfolio, with original exploratio
 
 ## Evidence
 
-[First execution run](https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49717030621): 13 passed, four audio tests failed. Resampling and CLAP input fixes applied; rerun pending. New CI saves executed notebooks and appends their genuine outputs to the historical-style portfolio notebook under a distinct reproducibility evidence section. See [Actions](https://github.com/Jcortes416/applied-machine-learning-lab/actions/workflows/notebook-validation.yml) and [evidence](evidence/) after publication. Passing smoke tests do not establish that every historical cell was rerun, nor model accuracy.
+All 17 earlier smoke notebooks passed the [recorded GitHub Actions run](https://github.com/Jcortes416/applied-machine-learning-lab/actions/runs/49892793053). [Execution evidence](evidence/) contains the executed notebooks, package versions, and results. These checks verify the tested inference and integration paths. Reproducing the historical experiments requires their original inputs and environments where documented.
 
 [Provenance](manifest.json) · [Validation roadmap](docs/VALIDATION.md) · [Publication review](docs/PUBLICATION.md).
