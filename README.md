@@ -1,16 +1,34 @@
 # Applied Machine Learning Lab
 
-Jessie Cortes's original applied ML notebook portfolio, with original explorations preserved and modern reproducibility checks kept separate. The 17 projects cover neural networks, NLP, computer vision, speech and deployment.
+**Jessie Cortes | AI certification coursework and applied ML portfolio**
 
-## AI certification coursework
+A collection of hands-on experiments in deep learning, machine learning, computer vision, natural language processing, intelligent agents and model deployment. The certification projects show the full workflow: preprocessing, model design, training, evaluation, comparison and prototype development.
 
-[Explore Deep Learning and School AI coursework](coursework/README.md), including image transfer learning, retrieval, generative models, and a lecture-assistant capstone.
+## Featured AI certification projects
+
+| Project | What I built | Recorded result / evidence |
+| --- | --- | --- |
+| **[Breast-cancer classification](coursework/deep-learning/breast-cancer-classification.md)** | Four-layer LSTM for Wisconsin Diagnostic Breast Cancer features; compared my baseline with two AI-assisted configurations | **96.49% accuracy**, **95.8% malignant recall**, **95.8% F1** (171 records; validation reused for evaluation) |
+| **[Flower classification](coursework/deep-learning/flower-transfer-learning/)** | VGG16 transfer learning, frozen vs. fine-tuned backbone, dropout and learning-rate experiments | **87.36% reported test accuracy** vs. 82.61% baseline (+4.76 percentage points) |
+| **[Hotel review intelligence](coursework/BENCHMARKS.md#hotel-review-intelligence-and-chatbot)** | Naive Bayes, BERT, RoBERTa, score prediction, topic modeling and LangChain chatbot | Saved classifier reports; **training/evaluation overlap invalidates their generalization scores** |
+| **[Neural-network regression](coursework/BENCHMARKS.md#neural-network-regression)** | Keras dense architectures and optimizer/activation comparisons | **34.51 test MSE** and **3.58 test MAE** from separate historical baseline fits |
+| **[Convolutional variational autoencoder](coursework/deep-learning/variational-autoencoder/)** | Encoder/decoder trained on Shapes3D; two-dimensional latent space and visual reconstruction | **144,000 training images**, 30 epochs; saved reconstruction and KL losses |
+| **[Probabilistic agents and Wumpus World](coursework/BENCHMARKS.md#wumpus-world-intelligent-agents)** | Grid-world simulation, agent actions, probabilistic belief states and experience collection | 4 × 4 world, 13 belief-state planes; saved sample simulation traces |
+| **[Lecture assistant capstone](coursework/school-ai/lecture-assistant.md)** | Audio extraction, Whisper transcription and GPT-based question answering over a course corpus | Working prototype; retrieval reliability documented as a limitation |
+
+**Evidence standard:** Figures above are recovered from saved coursework notebook outputs, not newly reproduced claims. Some experiments reused test data or have other limitations. See the [benchmark ledger](coursework/BENCHMARKS.md) for exact source cells and evaluation notes.
+
+### New reproducible breast-cancer benchmark
+
+A separate, independently run CPU baseline compares majority-class prediction, logistic regression and a small MLP using stratified 70/30 data splitting and five-fold cross-validation on training data only. Logistic regression selected by development CV achieved **97.08% held-out accuracy**, **0.9975 ROC-AUC**, and **93.75% malignant recall** on 171 records. This is a new benchmark, not the original LSTM score. See the [methods and results](coursework/deep-learning/breast-cancer-classification.md#independent-reproducible-baseline).
+
+[Explore the complete certification coursework index](coursework/README.md) · [Benchmark ledger](coursework/BENCHMARKS.md) · [Reproducibility checks](evidence/)
 
 ## Run the notebooks
 
-The [certification coursework](coursework/README.md#run-the-examples) includes a Python 3.11 setup and four standalone examples. For the 17 earlier projects, each project page links to the runnable `SmokeTest.ipynb` and its dependencies. The original `Experiment.ipynb` notebooks preserve the learning experiments and may need older environments, local data or media, Colab, model downloads, or external services.
+The [certification coursework](coursework/README.md#run-the-examples) includes a Python 3.11 setup and four standalone examples. For the 17 earlier projects, each project page links to the runnable `SmokeTest.ipynb` and its dependencies. The earlier `Experiment.ipynb` notebooks preserve the learning experiments and may need older environments, local data or media, Colab, model downloads, or external services.
 
-## Portfolio
+## Earlier notebook portfolio
 
 | Project | Original notebook | Modern smoke test | Historical source |
 | --- | --- | --- | --- |
