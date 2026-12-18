@@ -1,26 +1,28 @@
 # AI certification coursework
 
-Selected work by Jessie Cortes from the Deep Learning and School AI coursework archive. These entries describe the student experiments, the implementation decisions, and what the available evidence supports.
+Selected work by Jessie Cortes from Deep Learning (SCS 3546), Machine Learning, and Intelligent Agents / School AI. The portfolio separates recorded coursework experiments, later reproducibility checks and unverified design sketches.
 
-## Deep Learning ? SCS 3546
+**[Benchmark ledger](BENCHMARKS.md)** — historical notebook outputs, methodology, limitations, and new independently measured results.
 
-| Project | Portfolio evidence |
-| --- | --- |
-| Keras regression | [Existing lab project](../projects/deep-learning/keras-regression/) |
-| Flower classification with VGG16 | [Case study and selected model code](deep-learning/flower-transfer-learning/) |
-| Lexical and semantic retrieval | [Comparison and runnable TF-IDF baseline](deep-learning/retrieval-comparison/) |
-| Convolutional variational autoencoder | [Case study and architecture reconstruction](deep-learning/variational-autoencoder/) |
-| Breast-cancer classification coursework | [Dataset and evaluation review](deep-learning/breast-cancer-classification.md) |
+## Featured projects
 
-## School AI
+| Project | Model / task | Evidence |
+| --- | --- | --- |
+| [Breast-cancer classification](deep-learning/breast-cancer-classification.md) | LSTM, binary classification | 96.49% recorded accuracy; new independent baseline with 97.08% held-out accuracy |
+| [Flower classification](deep-learning/flower-transfer-learning/) | VGG16 transfer learning | 87.36% highest recorded test accuracy; reused test set for comparisons |
+| [Hotel review intelligence and chatbot](BENCHMARKS.md#hotel-review-intelligence-and-chatbot) | Naive Bayes, BERT, RoBERTa, LangChain | Saved classifier and regression outputs; classifier evaluation leakage disclosed |
+| [Neural-network regression](BENCHMARKS.md#neural-network-regression) | Dense Keras models | Historical MSE 34.51, MAE 3.58 (different baseline fits) |
+| [Convolutional variational autoencoder](deep-learning/variational-autoencoder/) | Shapes3D, reconstruction, latent generation | 2D latent space, 144,000 training examples, 30 epochs |
+| [Wumpus World](BENCHMARKS.md#wumpus-world-intelligent-agents) | Simulation and probabilistic agents | Agent traces and 13-plane belief-state representation |
+| [Lecture assistant](school-ai/lecture-assistant.md) | Audio → transcription → question answering | Capstone architecture and contribution |
 
-| Project | Portfolio evidence |
-| --- | --- |
-| Nearest-neighbor estimation | [Runnable reconstruction of the NumPy exercise](school-ai/nearest-neighbor-estimation/) |
-| Intelligent Agents lecture assistant | [Capstone architecture, contribution, and limitations](school-ai/lecture-assistant.md) |
-| Review analysis | [Design sketch and implementation status](school-ai/review-analysis.md) |
+## Additional coursework
 
-The coursework notes distinguish historical experiments from new, small checks. The public material consists of portfolio summaries, selected implementation code, and newly written examples. The original course archive contains assignment sheets, private identifiers, lecture materials, and data files. Dataset and framework references are credited where used.
+- [Lexical and semantic retrieval](deep-learning/retrieval-comparison/): TF-IDF, GloVe and BERT comparison and runnable lexical baseline.
+- [Nearest-neighbor estimation](school-ai/nearest-neighbor-estimation/): NumPy implementation using L1/L2 distance and aggregation.
+- [Review analysis design sketch](school-ai/review-analysis.md): modular preprocessing, classification and topic-analysis interfaces.
+
+Raw archival coursework is not required to run the clean portfolio examples. Historical results have not been retrained in the current environment; original data, legacy dependencies, and credential-free settings may be needed. Do not use any credentials or private keys from an archive.
 
 ## Run the examples
 
@@ -33,4 +35,4 @@ python -m jupyterlab
 
 Open a notebook under `coursework/`, select the Python 3 kernel from that environment, and run all cells. The examples use small local fixtures or construct models with randomly initialized weights. Installing packages requires network access. Running the notebooks requires no course data, credentials, model downloads, or GPU.
 
-All four notebooks completed in fresh Jupyter kernels on Windows with Python 3.11.9, NumPy 1.26.4, scikit-learn 1.6.1, TensorFlow CPU 2.16.2, and Keras 3.16.0. The TensorFlow checks verify model construction and a synthetic forward pass.
+The four original standalone notebooks completed in fresh Jupyter kernels on Windows with Python 3.11.9, NumPy 1.26.4, scikit-learn 1.6.1, TensorFlow CPU 2.16.2, and Keras 3.16.0. The TensorFlow checks verify model construction and a synthetic forward pass.
