@@ -1,6 +1,6 @@
-# AI certification coursework
+# University of Toronto Artificial Intelligence certificate coursework
 
-Selected work by Jessie Cortes from Deep Learning (SCS 3546), Machine Learning, and Intelligent Agents / School AI. The portfolio separates recorded coursework experiments, later reproducibility checks and unverified design sketches.
+Selected 2024 work by Jessie Cortes from the [Artificial Intelligence Certificate](https://learn.utoronto.ca/programs-courses/certificates/artificial-intelligence) — University of Toronto, School of Continuing Studies, including Deep Learning (SCS 3546), Machine Learning, and Intelligent Agents / School AI. The portfolio separates recorded coursework experiments, later reproducibility checks and unverified design sketches.
 
 **[Benchmark ledger](BENCHMARKS.md)** — historical notebook outputs, methodology, limitations, and new independently measured results.
 
@@ -17,6 +17,8 @@ Selected work by Jessie Cortes from Deep Learning (SCS 3546), Machine Learning, 
 | [Lecture assistant](school-ai/lecture-assistant.md) | Audio → transcription → question answering | Capstone architecture and contribution |
 
 ## Additional coursework
+
+The [practice notebook archive](../docs/PRACTICE_NOTEBOOKS.md) is separate from these selected projects.
 
 - [Lexical and semantic retrieval](deep-learning/retrieval-comparison/): TF-IDF, GloVe and BERT comparison and runnable lexical baseline.
 - [Nearest-neighbor estimation](school-ai/nearest-neighbor-estimation/): NumPy implementation using L1/L2 distance and aggregation.
